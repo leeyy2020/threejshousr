@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>方案 A · 别墅漫游</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script src="../assets/villa.js" defer></script>
+</head>
+<body>
+<main class="app">
+  <header class="top">
+    <div class="identity"><span class="model-mark" aria-hidden="true"><i></i><i></i><i></i></span><div><h1>别墅漫游</h1><p>方案 A · <a href="../blender/walk/index.html" style="color:inherit;text-underline-offset:3px">Blender 光照漫游 ↗</a></p></div></div>
+    <div class="mode" role="group" aria-label="浏览方式"><button id="orbit-mode" type="button" aria-pressed="true">模型总览</button><button id="walk-mode" type="button" aria-pressed="false">进入漫游</button></div>
+  </header>
+  <section id="stage" aria-label="住宅三维场景">
+    <canvas id="villa" tabindex="0" aria-label="三维别墅。总览时拖动旋转、滚轮缩放。漫游时用 W A S D 或方向键移动，拖动转头，也可用 Q E 转向。"></canvas>
+    <div class="scene-tools">
+      <nav id="layer-buttons" aria-label="按楼层剖视"></nav>
+      <label id="scope-field"><span>剖视范围</span><select id="scope" aria-label="剖视范围"></select></label>
+      <label id="place-field" hidden><span>快速定位</span><select id="destination" aria-label="快速定位"></select></label>
+      <p id="place" hidden></p>
+    </div>
+    <div class="camera-tools" id="orbit-tools" role="group" aria-label="相机控制">
+      <button id="plan" type="button" aria-pressed="false">俯视</button><button id="zoom-out" type="button" title="缩小" aria-label="缩小">−</button><button id="zoom-in" type="button" title="放大" aria-label="放大">＋</button><button id="reset" type="button">复位</button>
+    </div>
+    <div id="joystick" hidden role="group" aria-label="拖动摇杆移动" title="拖动摇杆移动"><div id="stick"></div></div>
+    <details id="map-panel" hidden><summary>楼层平面</summary><svg id="floor-map" role="img" aria-label="平面中的行走位置和视线方向"></svg></details>
+    <div id="status" class="status" role="status">正在搭建三维场景…</div>
+  </section>
+  <footer><p id="help">拖动旋转 · 滚轮缩放</p><a id="reference" href="../villa-concept/方案A/原片层级校准稿/index.html" target="_blank" rel="noopener">对照参考图</a></footer>
+</main>
+</body></html>

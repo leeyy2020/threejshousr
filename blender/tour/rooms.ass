@@ -1,0 +1,51 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Film,Songti SC,119,&H00F2FCFF,&H00F2FCFF,&HE5161514,&H7313110A,0,0,0,0,100,100,16,0,1,1,3,5,0,0,0,1
+Style: Room,PingFang SC,58,&H00F8FDFF,&H00FFFFFF,&HCC1D160F,&H80141610,0,0,0,0,100,100,4,0,1,1,2,4,0,0,0,1
+Style: Small,Avenir Next,34,&H00F2FCFF,&H00FFFFFF,&HC9181009,&H7815120A,-1,0,0,0,100,100,6,0,1,1,2,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.38,0:00:04.88,Film,,0,0,0,,{\pos(549,843)\fad(720,670)\blur1.3}采光井下
+Dialogue: 0,0:00:00.76,0:00:04.88,Small,,0,0,0,,{\an5\pos(542,948)\fad(700,670)\blur.7\fsp7}A   /   ROOM TOUR
+Dialogue: 0,0:00:06.18,0:00:08.85,Small,,0,0,0,,{\pos(74,1542)\fad(310,430)\blur.75}01{\fsp1\p1}m 17 -1 l 93 -1 93 1 17 1{\p0}
+Dialogue: 0,0:00:06.25,0:00:08.85,Room,,0,0,0,,{\pos(73,1604)\fad(310,430)\blur.74}客卫
+Dialogue: 0,0:00:09.18,0:00:11.96,Small,,0,0,0,,{\pos(74,1542)\fad(310,430)\blur.75}01{\fsp1\p1}m 17 -1 l 93 -1 93 1 17 1{\p0}
+Dialogue: 0,0:00:09.25,0:00:11.96,Room,,0,0,0,,{\pos(73,1604)\fad(310,430)\blur.74}健身区
+Dialogue: 0,0:00:15.18,0:00:17.96,Small,,0,0,0,,{\pos(74,1542)\fad(310,430)\blur.75}01{\fsp1\p1}m 17 -1 l 93 -1 93 1 17 1{\p0}
+Dialogue: 0,0:00:15.25,0:00:17.96,Room,,0,0,0,,{\pos(73,1604)\fad(310,430)\blur.74}餐厨
+Dialogue: 0,0:00:21.18,0:00:23.96,Small,,0,0,0,,{\pos(74,1542)\fad(310,430)\blur.75}01{\fsp1\p1}m 17 -1 l 93 -1 93 1 17 1{\p0}
+Dialogue: 0,0:00:21.25,0:00:23.96,Room,,0,0,0,,{\pos(73,1604)\fad(310,430)\blur.74}岛台与餐桌
+Dialogue: 0,0:00:27.18,0:00:29.96,Small,,0,0,0,,{\pos(74,1542)\fad(310,430)\blur.75}01{\fsp1\p1}m 17 -1 l 93 -1 93 1 17 1{\p0}
+Dialogue: 0,0:00:27.25,0:00:29.96,Room,,0,0,0,,{\pos(73,1604)\fad(310,430)\blur.74}后院
+Dialogue: 0,0:00:39.18,0:00:41.85,Small,,0,0,0,,{\pos(74,1542)\fad(310,430)\blur.75}01{\fsp1\p1}m 17 -1 l 93 -1 93 1 17 1{\p0}
+Dialogue: 0,0:00:39.25,0:00:41.85,Room,,0,0,0,,{\pos(73,1604)\fad(310,430)\blur.74}通往夹层
+Dialogue: 0,0:00:45.18,0:00:47.96,Small,,0,0,0,,{\pos(74,1542)\fad(310,430)\blur.75}M{\fsp1\p1}m 17 -1 l 93 -1 93 1 17 1{\p0}
+Dialogue: 0,0:00:45.25,0:00:47.96,Room,,0,0,0,,{\pos(73,1604)\fad(310,430)\blur.74}俯看客厅
+Dialogue: 0,0:00:57.18,0:00:59.96,Small,,0,0,0,,{\pos(74,1542)\fad(310,430)\blur.75}B1{\fsp1\p1}m 17 -1 l 93 -1 93 1 17 1{\p0}
+Dialogue: 0,0:00:57.25,0:00:59.96,Room,,0,0,0,,{\pos(73,1604)\fad(310,430)\blur.74}挑空客厅
+Dialogue: 0,0:01:12.18,0:01:14.85,Small,,0,0,0,,{\pos(74,1542)\fad(310,430)\blur.75}B1{\fsp1\p1}m 17 -1 l 93 -1 93 1 17 1{\p0}
+Dialogue: 0,0:01:12.25,0:01:14.85,Room,,0,0,0,,{\pos(73,1604)\fad(310,430)\blur.74}琴角
+Dialogue: 0,0:01:15.18,0:01:17.85,Small,,0,0,0,,{\pos(74,1542)\fad(310,430)\blur.75}B1{\fsp1\p1}m 17 -1 l 93 -1 93 1 17 1{\p0}
+Dialogue: 0,0:01:15.25,0:01:17.85,Room,,0,0,0,,{\pos(73,1604)\fad(310,430)\blur.74}储物间
+Dialogue: 0,0:01:18.18,0:01:20.96,Small,,0,0,0,,{\pos(74,1542)\fad(310,430)\blur.75}M{\fsp1\p1}m 17 -1 l 93 -1 93 1 17 1{\p0}
+Dialogue: 0,0:01:18.25,0:01:20.96,Room,,0,0,0,,{\pos(73,1604)\fad(310,430)\blur.74}书房
+Dialogue: 0,0:01:24.18,0:01:26.96,Small,,0,0,0,,{\pos(74,1542)\fad(310,430)\blur.75}02{\fsp1\p1}m 17 -1 l 93 -1 93 1 17 1{\p0}
+Dialogue: 0,0:01:24.25,0:01:26.96,Room,,0,0,0,,{\pos(73,1604)\fad(310,430)\blur.74}楼梯厅
+Dialogue: 0,0:01:30.18,0:01:32.96,Small,,0,0,0,,{\pos(74,1542)\fad(310,430)\blur.75}02{\fsp1\p1}m 17 -1 l 93 -1 93 1 17 1{\p0}
+Dialogue: 0,0:01:30.25,0:01:32.96,Room,,0,0,0,,{\pos(73,1604)\fad(310,430)\blur.74}次卧
+Dialogue: 0,0:01:36.18,0:01:38.85,Small,,0,0,0,,{\pos(74,1542)\fad(310,430)\blur.75}02{\fsp1\p1}m 17 -1 l 93 -1 93 1 17 1{\p0}
+Dialogue: 0,0:01:36.25,0:01:38.85,Room,,0,0,0,,{\pos(73,1604)\fad(310,430)\blur.74}家政间
+Dialogue: 0,0:01:39.18,0:01:41.96,Small,,0,0,0,,{\pos(74,1542)\fad(310,430)\blur.75}02{\fsp1\p1}m 17 -1 l 93 -1 93 1 17 1{\p0}
+Dialogue: 0,0:01:39.25,0:01:41.96,Room,,0,0,0,,{\pos(73,1604)\fad(310,430)\blur.74}衣帽间
+Dialogue: 0,0:01:45.18,0:01:47.96,Small,,0,0,0,,{\pos(74,1542)\fad(310,430)\blur.75}02{\fsp1\p1}m 17 -1 l 93 -1 93 1 17 1{\p0}
+Dialogue: 0,0:01:45.25,0:01:47.96,Room,,0,0,0,,{\pos(73,1604)\fad(310,430)\blur.74}主卫
+Dialogue: 0,0:01:54.18,0:01:56.96,Small,,0,0,0,,{\pos(74,1542)\fad(310,430)\blur.75}02{\fsp1\p1}m 17 -1 l 93 -1 93 1 17 1{\p0}
+Dialogue: 0,0:01:54.25,0:01:56.96,Room,,0,0,0,,{\pos(73,1604)\fad(310,430)\blur.74}主卧

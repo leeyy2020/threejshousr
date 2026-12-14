@@ -1,0 +1,23 @@
+2026-12-12 17:49:04 正在准备 Cycles 渲染，首次加载 Metal 着色器可能需要几分钟。
+00:00.018  color_management | Using config from OCIO: "/Applications/Blender.app/Contents/Resources/5.3/datafiles/colormanagement/config.ocio"
+00:00.310  blend            | Read blend: "/Users/liyueyang/Desktop/threejs/blender/cycles/采光井下-Cycles.blend"
+2026-12-12 17:49:05 Metal GPU, 32 samples, 9 bounces, AgX, -1.26 EV, 0 already rendered
+02:31.479  render           | Saved: '/Users/liyueyang/Desktop/threejs/blender/cycles/frames/partial-1540.png'
+2026-12-12 17:51:36 1/2880 frame=1540 sec=150.79
+02:54.401  render           | Saved: '/Users/liyueyang/Desktop/threejs/blender/cycles/frames/partial-1541.png'
+2026-12-12 17:51:59 2/2880 frame=1541 sec=22.92
+03:16.495  render           | Saved: '/Users/liyueyang/Desktop/threejs/blender/cycles/frames/partial-1542.png'
+2026-12-12 17:52:21 3/2880 frame=1542 sec=22.09
+03:38.968  render           | Saved: '/Users/liyueyang/Desktop/threejs/blender/cycles/frames/partial-1543.png'
+2026-12-12 17:52:43 4/2880 frame=1543 sec=22.49
+04:01.458  render           | Saved: '/Users/liyueyang/Desktop/threejs/blender/cycles/frames/partial-1544.png'
+2026-12-12 17:53:06 5/2880 frame=1544 sec=22.47
+04:24.108  render           | Saved: '/Users/liyueyang/Desktop/threejs/blender/cycles/frames/partial-1545.png'
+2026-12-12 17:53:29 6/2880 frame=1545 sec=22.65
+04:46.503  render           | Saved: '/Users/liyueyang/Desktop/threejs/blender/cycles/frames/partial-1546.png'
+2026-12-12 17:53:51 7/2880 frame=1546 sec=22.39
+05:09.021  render           | Saved: '/Users/liyueyang/Desktop/threejs/blender/cycles/frames/partial-1547.png'
+2026-12-12 17:54:14 8/2880 frame=1547 sec=22.52
+05:32.747  render           | Saved: '/Users/liyueyang/Desktop/threejs/blender/cycles/frames/partial-1548.png'
+2026-12-12 17:54:37 9/2880 frame=1548 sec=23.72
+2026-12-12 17:55:01 已暂停，保留了 9 帧。

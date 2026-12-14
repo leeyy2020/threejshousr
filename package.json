@@ -1,0 +1,16 @@
+{
+  "name": "afternoon-room",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild room=src/viewer.js villa=src/villa/viewer.js --bundle --minify --legal-comments=eof --target=es2020 --outdir=assets",
+    "dev": "esbuild room=src/viewer.js villa=src/villa/viewer.js --bundle --outdir=assets --servedir=. --serve=127.0.0.1:5173",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

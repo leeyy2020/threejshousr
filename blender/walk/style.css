@@ -1,0 +1,61 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{--paper:#fffef8f2;--ink:#253b32;--gap:clamp(16px,2vw,34px);font:14px/1.4 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:var(--ink)}
+body{margin:0;overflow:hidden;background:#e9e1d5}
+main,#photo,#stage{position:absolute;inset:0;width:100%;height:100%}
+#stage{display:block;outline:0;touch-action:none;cursor:grab}
+#stage:active{cursor:grabbing}
+#photo{background:#282924;display:grid;place-items:center}
+#photo img{width:100%;height:100dvh;object-fit:contain}
+header{display:flex;justify-content:space-between;align-items:start;position:absolute;inset:max(var(--gap),env(safe-area-inset-top)) var(--gap) auto;pointer-events:none}
+.paper{background:var(--paper);border-radius:15px;box-shadow:0 4px 24px #1914031a,0 0 0 1px #4433190c;backdrop-filter:blur(16px)}
+#brand,.modes,nav,button,summary,label{display:flex;align-items:center}
+#brand{padding:11px 17px;gap:10px;height:48px}
+#brand svg{width:26px;height:26px}
+#brand b{font-size:18px;letter-spacing:.02em}
+#room{border-left:1px solid #d6dbd2;padding-left:12px;font-size:14px}
+svg:not(#floor-map){display:block;width:20px;height:20px;stroke:currentColor;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+button,select,summary{color:inherit;cursor:pointer;font:inherit;background:none;border:none;font-weight:550}
+button{padding:10px 16px;border-radius:11px;justify-content:center;touch-action:manipulation}
+button:hover{background:#e3e9e2}
+.modes{padding:4px;pointer-events:auto}
+button[aria-pressed=true]{background:#284537;color:white}
+#loading{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);padding:14px 20px;text-align:center}
+#dock,#map,#joystick{position:absolute;bottom:max(var(--gap),env(safe-area-inset-bottom))}
+#dock{left:50%;transform:translateX(-50%);text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px;pointer-events:none}
+nav,#compare{pointer-events:auto}
+nav{padding:5px}
+nav button{padding:12px}
+#number{font-size:12px;font-variant-numeric:tabular-nums;color:#60766b;padding:0 8px 0 13px}
+select{width:142px;height:35px;outline-offset:1px}
+label{border-inline:1px solid #d7dbd4;padding-right:10px}
+#hint,#compare{font-size:13px;color:white;text-shadow:0 1px 4px #0005;background:#20251fb3;border-radius:20px;padding:6px 14px;white-space:nowrap;text-decoration:none}
+#map{right:var(--gap);overflow:hidden}
+summary{padding:13px 16px;gap:7px;justify-content:center;list-style:none}
+summary::-webkit-details-marker{display:none}
+#floor-map{display:block;width:160px;height:180px;margin:0 12px 12px}
+#joystick{left:var(--gap);width:100px;height:100px;border-radius:50%;touch-action:none;cursor:move;background:#fffefa6b;box-shadow:inset 0 0 0 1px #fffc,0 4px 20px #2325211e;display:grid;place-items:center}
+#joystick:before,#joystick:after{content:'';background:#26392e60;width:78%;height:1px;position:absolute}
+#joystick:after{transform:rotate(90deg)}
+#stick{width:38%;height:38%;background:#365645;border:2px solid #fffc;border-radius:50%;box-shadow:0 3px 12px #0002;z-index:1}
+body.still #dock{bottom:var(--gap)}
+body.still #hint{display:none}
+@media(max-width:730px){
+  :root{--gap:12px}
+  #brand{padding:8px 10px;gap:6px;height:42px}#brand b,#brand svg{display:none!important}#room{border:0;padding:0;font-size:13px}
+  .modes button{padding:8px 10px;font-size:13px}
+  #dock{bottom:max(14px,env(safe-area-inset-bottom))}
+  #joystick,#map{bottom:calc(118px + env(safe-area-inset-bottom))}
+  #map summary{padding:10px 12px}#floor-map{width:115px;height:130px}
+  #hint{font-size:12px}nav button{padding:10px}
+}
+@media(max-height:450px){#joystick,#map{bottom:12px}#hint{display:none}#joystick{width:75px;height:75px}#floor-map{width:90px;height:100px}}
+@media(max-width:800px){body.still #photo img{height:calc(100dvh - 184px)}}
+@media(min-width:850px) and (min-height:500px){
+ body:not(.still) #dock{bottom:auto;top:var(--gap)}
+ body:not(.still) nav{height:48px}
+ body:not(.still) #hint{position:fixed;top:calc(100dvh - 2 * var(--gap) - 32px)}
+}
+body.clean header,body.clean #dock,body.clean #joystick,body.clean #map{display:none}
+#photo img{cursor:zoom-in}
+body.clean #photo img{height:100dvh;cursor:zoom-out}

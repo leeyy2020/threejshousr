@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f4ec">
+<title>A宅 · 全屋漫游</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<main id="app">
+  <canvas id="stage" tabindex="0" aria-label="漫游视图。拖动转头，方向键或 WASD 行走，点击地面走近。"></canvas>
+  <section id="photo" hidden><img id="image" src="../previews/01.jpg" alt="客厅渲染图"></section>
+  <header>
+    <div id="brand" class="paper"><svg viewBox="0 0 32 32"><path d="M3 27V10l13-6 13 6v17H3Zm0-17 13 6 13-6M16 16v11M3 18l13 6 13-6"/></svg><b>A宅</b><span id="room">地下 · 挑空客厅</span></div>
+    <div class="paper modes"><button id="walk" aria-pressed="true">自由漫游</button><button id="still" aria-pressed="false">渲染图</button></div>
+  </header>
+  <div id="loading" class="paper" role="status">正在载入全屋光照…</div>
+  <div id="joystick" aria-label="拖动摇杆移动"><i id="stick"></i></div>
+  <details id="map" class="paper">
+    <summary><svg viewBox="0 0 24 24"><path d="M3 4h18v16H3zM3 12h9V4m4 16v-6h5"/></svg>平面图</summary>
+    <svg id="floor-map" aria-label="当前楼层、位置和朝向"></svg>
+  </details>
+  <div id="dock">
+    <div id="hint"></div>
+    <nav class="paper">
+      <button id="prev" aria-label="上一机位"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+      <label><span id="number">01</span><select id="pick" aria-label="快速定位"></select></label>
+      <button id="next" aria-label="下一机位"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+    </nav>
+    <a id="compare" href="../index.html" hidden>对照小红书原片 ↗</a>
+  </div>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body></html>

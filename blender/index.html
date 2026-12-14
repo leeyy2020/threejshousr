@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A宅 · 原片与 Blender 机位对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#222d26;font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}main{max-width:1280px;margin:auto;padding:24px 4vw}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:10px}h1,h2,p,figure{margin:0}h1{font-size:21px;font-weight:500}h2{font-weight:500;letter-spacing:.03em;font-size:29px;margin:12px 0 20px}.tiny,figcaption,footer{font-size:12px;letter-spacing:.06em;color:#64695f}a{color:inherit;text-underline-offset:5px}header{border-bottom:1px solid #d6d7ce;padding-bottom:18px}section{display:grid;grid-template-columns:minmax(200px,23%) 1fr;gap:5%;padding:25px 0}article{align-self:center}#info{min-height:108px;color:#536150}nav{margin-top:27px}button,select{border:1px solid #c9ccc1;border-radius:6px;background:transparent;color:inherit;font:inherit;cursor:pointer;padding:9px 13px}button:hover,button:focus{background:#284432;color:white}select{margin-top:20px;width:100%}figure{flex:1;min-width:0}figure:first-child{flex:.84375}img{display:block;width:100%;height:100%;object-fit:contain}figure a{display:block;height:min(67vh,57vw,780px)}figcaption{text-align:center;margin-bottom:12px}footer{padding:15px 0;border-top:1px solid #d6d7ce}#strip{display:flex;gap:8px;overflow:auto;padding-bottom:16px}#strip button{flex:0 0 57px;height:76px;padding:0;border:2px solid transparent;overflow:hidden;opacity:.63}#strip img{object-fit:cover}#strip button[aria-current=true]{border-color:#294734;opacity:1}#strip button:hover{opacity:1}#count{font-variant-numeric:tabular-nums}#layer{color:#895832}
+@media(max-width:780px){section{display:flex;flex-direction:column-reverse;gap:18px;padding:14px 0}h2{font-size:22px;margin:5px 0}figure a{height:73vw}article{width:100%}#info{min-height:0}nav{margin-top:12px}select{margin-top:10px}header{font-size:13px}h1{font-size:17px}figcaption{font-size:11px}}
+</style>
+<main>
+<header><h1>A宅　/　采光井下</h1><div><a href="tour/index.html">全屋视频 ↗</a>　<a id="go" href="walk/index.html">自由漫游 ↗</a>　<a href="A宅.blend" download>场景 ↓</a></div></header>
+<section>
+<article>
+<p id="layer" class="tiny"></p><h2 id="name"></h2><p id="info"></p>
+<nav><button id="prev" aria-label="上一机位">←</button><span id="count"></span><button id="next" aria-label="下一机位">→</button></nav>
+<select aria-label="选择机位" id="menu"></select>
+</article>
+<div class="row">
+<figure><figcaption id="stamp"></figcaption><a id="ref" target="_blank" rel="noopener"><img alt="小红书画面"></a></figure>
+<figure><figcaption>BLENDER　/　CYCLES</figcaption><a id="render" target="_blank" rel="noopener"><img alt="渲染预览"></a></figure>
+</div>
+</section>
+<div id="strip"></div>
+<footer>原片来自小红书 @ni尤珍《270平叠墅｜今天用roomtour看我家》。机位编号对应 Blender 时间轴帧号。可用左右方向键翻看，点击图片查看原尺寸。<br>建筑尺寸及墙线根据镜头推定。客卫、次卧、家政间内部与街景沿用 Three.js 方案并作补充。<a href="../villa-concept/方案A/原片参考/index.html">查看原片图集</a></footer>
+</main>
+<script>
+const rows=[
+['地下','挑空客厅','00m34s-挑空客厅与夹层','书房下方是储物间。弧形平台连接白色楼梯，沙发前留出一整块放花朵坐垫的空间。'],
+['一层','餐桌与岛台','00m08s-岛台与餐桌','木桌穿入白色岛台，背面是烤箱、开放调料格和灶台。水槽位置按窗洞和餐桌间距调整。'],
+['一层','后院门与楼梯','00m12s-餐桌、院门与楼梯','从餐桌旁望向黑框推拉门，右侧两跑楼梯连接上下层。'],
+['后院','遮阳伞下','00m21s-遮阳伞下的座位','折叠椅与小圆桌放在下沉的铺砖区，木平台通向院门。远处邻宅为推定背景。'],
+['后院','花池与洗手台','00m24s-洗手台与平台高差','沿院墙设置长花池、木围挡和深色百叶柜。木平台高出浅色铺地约十厘米。'],
+['地下','仰望采光井','00m38s-仰看室内采光井','从客厅仰看四格玻璃，上方通往一层室内。玻璃边框、扶壁及开口尺寸为推定值。'],
+['夹层','俯看客厅','00m40s-从高处俯看客厅','从弧形平台俯看沙发与投影墙。对照花朵坐垫、长地毯和影音设备的位置。'],
+['二层','衣帽间','01m29s-衣帽间旁的玻璃门','保留米色坐凳、拱形镜与黑框长虹玻璃门。套房的完整开间和柜深未实测。'],
+['二层','主浴室','01m33s-从门口看浴室','从衣帽间穿过移门，视线落在窗边独立浴缸上，右侧为无框淋浴隔断。'],
+['二层','开放淋浴区','01m37s-淋浴区与浴缸','暖光从顶面边缘洗向石材墙面，花洒下方保留通长坐台。'],
+['二层','主卧床区','01m58s-主卧床区','从衣帽间朝卧室内看，左侧是床头线灯和版画。远端窗帘引入柔光。'],
+['一层','餐厨望后院','02m09s-窗与玻璃门并排','厨房窗与推拉门之间有一段窄墙，用画框和绿植作参照。'],
+['一层','入户玄关','00m01s-入户第一眼','玄关以整面白柜遮挡直视餐厨的视线，侧边保留深色矮柜与花瓶。'],
+['一层','健身区','00m04s-健身区与镜墙','跑步机朝向窗户，左侧是镜墙，器械外形作了简化。'],
+['一层','沿餐桌向内','02m17s-沿餐桌向内看','从水槽一端看向餐桌与吊灯。远端柜体和过道参照现有三维布局。'],
+['夹层','书房内视','00m38s-仰看室内采光井','补充机位。原片从下方拍到书桌，这里根据该角度推定桌后书架与工作区布置。']
+];
+const $=id=>document.getElementById(id),pad=n=>String(n).padStart(2,'0'),path=i=>'previews/'+pad(i+1)+'.jpg';
+let current=0;
+rows.forEach(([layer,name],i)=>{
+ $('menu').add(new Option(pad(i+1)+'　'+name,i));
+ const b=document.createElement('button');b.title=name;b.innerHTML='<img src="'+path(i)+'" alt="'+name+'">';b.onclick=()=>show(i);$('strip').append(b);
+});
+function show(i){
+ current=(i+rows.length)%rows.length;
+ const [floor,title,file,info]=rows[current];$('go').href='walk/index.html#'+(current+1);
+ $('name').textContent=title;$('info').textContent=info;$('layer').textContent=floor+'　 /　 机位 '+pad(current+1);
+ $('stamp').textContent='原片　/　'+file.slice(0,5).replace('m',':');
+ $('count').textContent=pad(current+1)+'　/　16';$('menu').value=current;
+ for(const [k,url] of [['ref','../villa-concept/方案A/原片参考/关键视图/'+file+'.jpg'],['render',path(current)]]){$(k).href=url;$(k).firstElementChild.src=url}
+ [...$('strip').children].forEach((b,j)=>b.setAttribute('aria-current',j===current));
+ const b=$('strip').children[current];$('strip').scrollLeft=b.offsetLeft-$('strip').clientWidth/2;
+}
+$('prev').onclick=()=>show(current-1);$('next').onclick=()=>show(current+1);$('menu').onchange=e=>show(+e.target.value);
+document.onkeydown=e=>{if(e.target.tagName==='SELECT')return;if(e.key==='ArrowRight')show(current+1);if(e.key==='ArrowLeft')show(current-1)};
+show(Math.min(rows.length,Math.max(1,parseInt(location.hash.slice(1))||1))-1);
+</script>
+</html>
